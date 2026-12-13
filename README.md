@@ -4,6 +4,8 @@
 
 https://introduction-to-classical-music.github.io/introduction-to-classical-music-sites/
 
+2026-12-13：GitHub Pages 已更新至 **v0.1.4 0a0cf8**，基于官方资料库 c48fb6（作曲家 17 / 作品 24 / 版本 497 / 人物 770）重新构建；共 1317 个 HTML 页面 / 1587 个文件，ppVersion 0.1.3，sourceDigest 86063908…，siteDigest 68063557…，manifest SHA256 F4F84C89…。以下 2026-11-17 的线上记录（c6e42a4）已被本次更新取代。
+
 2026-11-17：GitHub Pages 0.1.1 已完成两次更新，当前线上为 **W10c `c6e42a4`**（W10b 内部链接 base 修复 149 页/607 处、W10a 规范化 `sourceDigest`、W3 本地资源 bridge 惰性脚本、45 张 legacy 图核验）。摘要与发布语义见 [docs/site-release-digest.md](docs/site-release-digest.md)。
 
 这个仓库只负责两件事：
