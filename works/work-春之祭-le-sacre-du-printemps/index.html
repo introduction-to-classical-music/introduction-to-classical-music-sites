@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>古典导聆不全书 | 春之祭</title><meta name="description" content="斯特拉文斯基为佳吉列夫俄罗斯芭蕾舞团创作的芭蕾音乐（1913），副标题「异教俄罗斯图景」。1913 年 5 月 29 日由皮埃尔·蒙都在巴黎香榭丽舍剧院首演，因音乐与舞蹈的剧烈不协和引发剧场骚动，成为二十世纪音乐史上最著名的首演事件之一。作品分「大地的崇拜」与「献祭」两部分。"><link rel="icon" href="/introduction-to-classical-music-sites/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/introduction-to-classical-music-sites/favicon.svg"><link rel="shortcut icon" href="/introduction-to-classical-music-sites/favicon.ico"><link rel="stylesheet" href="/introduction-to-classical-music-sites/_astro/BaseLayout.BT2DtkSD.css"></head> <body> <header class="site-header"> <div class="container site-header__inner"> <div class="site-header__spacer" aria-hidden="true"></div> <nav class="site-nav" aria-label="主导航"> <a href="/introduction-to-classical-music-sites/">首页</a><a href="/introduction-to-classical-music-sites/composers/">作曲家</a><a href="/introduction-to-classical-music-sites/conductors/">指挥</a><a href="/introduction-to-classical-music-sites/search/">搜索</a><a href="/introduction-to-classical-music-sites/about/">关于</a> </nav> <div class="site-search-shell" data-site-search> <button class="site-search__toggle" type="button" aria-label="打开搜索" aria-expanded="false"> <svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M10.5 4.5a6 6 0 1 0 0 12a6 6 0 0 0 0-12Zm0-1.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 0 1 0-15Zm6.1 12.54l4.43 4.42l-1.06 1.06l-4.42-4.43z"></path> </svg> </button> <form action="/introduction-to-classical-music-sites/search/" class="site-search" role="search"> <label class="sr-only" for="global-search">搜索</label> <input id="global-search" name="q" type="search" placeholder="搜索作曲家、指挥、乐团、类型、作品"> </form> </div> </div> </header> <script>
+  const searchShell = document.querySelector("[data-site-search]");
+  const toggle = searchShell?.querySelector(".site-search__toggle");
+  const input = searchShell?.querySelector("input");
+
+  toggle?.addEventListener("click", () => {
+    const nextState = !searchShell.classList.contains("is-open");
+    searchShell.classList.toggle("is-open", nextState);
+    toggle.setAttribute("aria-expanded", nextState ? "true" : "false");
+    if (nextState && input instanceof HTMLInputElement) {
+      input.focus();
+    }
+  });
+
+  input?.addEventListener("blur", () => {
+    if (input instanceof HTMLInputElement && !input.value.trim()) {
+      searchShell?.classList.remove("is-open");
+      toggle?.setAttribute("aria-expanded", "false");
+    }
+  });
+</script> <main class="page-shell">  <div class="container page-section"> <section class="section-heading section-heading--centered"> <p class="section-heading__eyebrow">Work</p> <h1>春之祭</h1> <p class="page-note"> 伊戈尔·斯特拉文斯基  / 芭蕾 </p> <p class="page-lead">Le Sacre du printemps (The Rite of Spring)</p>  </section> <div class="expandable-summary composer-summary" data-expandable-summary style="--expandable-summary-lines:8;"><p class="expandable-summary__content body-copy" data-expandable-summary-content>斯特拉文斯基为佳吉列夫俄罗斯芭蕾舞团创作的芭蕾音乐（1913），副标题「异教俄罗斯图景」。1913 年 5 月 29 日由皮埃尔·蒙都在巴黎香榭丽舍剧院首演，因音乐与舞蹈的剧烈不协和引发剧场骚动，成为二十世纪音乐史上最著名的首演事件之一。作品分「大地的崇拜」与「献祭」两部分。</p></div><script>
+  const expandableSummaries = document.querySelectorAll("[data-expandable-summary]");
+
+  expandableSummaries.forEach((container) => {
+    const content = container.querySelector("[data-expandable-summary-content]");
+    const toggle = container.querySelector("[data-expandable-summary-toggle]");
+    const tail = container.querySelector("[data-expandable-summary-tail]");
+
+    if (!content || !toggle || !tail) {
+      return;
+    }
+
+    const updateVisibility = () => {
+      const collapsed = !container.classList.contains("is-expanded");
+      const overflowing = content.scrollHeight > content.clientHeight + 2;
+      tail.hidden = !overflowing && collapsed;
+    };
+
+    toggle.addEventListener("click", () => {
+      const expanded = container.classList.toggle("is-expanded");
+      toggle.textContent = expanded ? toggle.dataset.collapseLabel || "折叠" : toggle.dataset.expandLabel || "展开";
+      toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+      if (!expanded) {
+        requestAnimationFrame(updateVisibility);
+      }
+    });
+
+    requestAnimationFrame(updateVisibility);
+    window.addEventListener("resize", updateVisibility, { passive: true });
+  });
+</script>  <div class="section-divider"></div> <section> <div class="section-heading section-heading--centered section-heading--subsection"> <p class="section-heading__eyebrow">Recommended Recordings</p> <h2>推荐版本</h2> </div> <div class="work-recording-list"> <article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-施泰因贝格1970/">威廉·施泰因贝格 - 波士顿交响乐团 - 1970</a></h3> <p class="page-note">Steinberg - Boston Symphony Orchestra - 1970</p> <p class="page-note">1970 路 波士顿 Boston（现场）</p> <p>1970 年波士顿交响乐团现场（定音鼓首席：Everett “Vic” Firth）。指挥：威廉·施泰因贝格。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-斯特拉文斯基1929/">伊戈尔·斯特拉文斯基 - 巴黎交响乐团 - 1929-05-07 至 1929-05-10</a></h3> <p class="page-note">Stravinsky - Orchestre Symphonique de Paris - 1929-05-07 至 1929-05-10</p> <p class="page-note">1929-05-07 至 1929-05-10 路 巴黎 Paris（香榭丽舍大街录音室，待考）</p> <p>1929 年 5 月 7–10 日巴黎录音，斯特拉文斯基亲自指挥巴黎交响乐团（Pearl 发行）。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-克拉夫特2006/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-克拉夫特2006/春之祭-克拉夫特2006-7c0c0aa6cfa8.png" alt="罗伯特·克拉夫特 - 爱乐乐团 - 2006-04-29 至 2006-04-30" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-克拉夫特2006/">罗伯特·克拉夫特 - 爱乐乐团 - 2006-04-29 至 2006-04-30</a></h3> <p class="page-note">Craft - Philharmonia Orchestra - 2006-04-29 至 2006-04-30</p> <p class="page-note">2006-04-29 至 2006-04-30 路 伦敦阿比路一号录音室 Abbey Road Studio 1, London</p> <p>2006 年 4 月 29–30 日伦敦阿比路一号录音室录音（Naxos 2007 年斯特拉文斯基 125 周年纪念专辑；同辑另收小提琴协奏曲，2007-01 录制）。指挥：罗伯特·克拉夫特；乐团：爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-吉伦2001/">吉伦 - 柏林交响乐团 - 2001</a></h3> <p class="page-note">Gielen - Berliner Sinfonie-Orchester - 2001</p> <p class="page-note">2001 路 柏林 Berlin（现场）</p> <p>2001 年柏林交响乐团现场。指挥：米夏埃尔·吉伦。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-蒙都1951/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-蒙都1951/春之祭-蒙都1951-e7cb0136526e.png" alt="蒙都 - 波士顿交响乐团 - 1951-01-28" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-蒙都1951/">蒙都 - 波士顿交响乐团 - 1951-01-28</a></h3> <p class="page-note">Monteux - Boston Symphony Orchestra - 1951-01-28</p> <p class="page-note">1951-01-28 路 波士顿交响大厅 Symphony Hall, Boston</p> <p>1951 年 1 月 28 日波士顿交响大厅录音（RCA LM-1149）。指挥：皮埃尔·蒙都——他正是 1913 年该作首演的指挥。乐团：波士顿交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-布列兹1969/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-布列兹1969/春之祭-布列兹1969-42a211c4b820.png" alt="布列兹 - 克利夫兰管弦乐团 - 1969-07-28" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-布列兹1969/">布列兹 - 克利夫兰管弦乐团 - 1969-07-28</a></h3> <p class="page-note">Boulez - The Cleveland Orchestra - 1969-07-28</p> <p class="page-note">1969-07-28 路 克利夫兰塞弗伦斯音乐厅 Severance Hall, Cleveland</p> <p>1969 年 7 月 28 日克利夫兰塞弗伦斯音乐厅录音（Sony；与《彼得鲁什卡》同辑；采用 1947 年修订版）。指挥：皮埃尔·布列兹；乐团：克利夫兰管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-布列兹1991/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-布列兹1991/春之祭-布列兹1991-0ec04c09a84e.png" alt="布列兹 - 克利夫兰管弦乐团 - 1991-03" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-布列兹1991/">布列兹 - 克利夫兰管弦乐团 - 1991-03</a></h3> <p class="page-note">Boulez - The Cleveland Orchestra - 1991-03</p> <p class="page-note">1991-03 路 克利夫兰共济会礼堂 Masonic Auditorium, Cleveland</p> <p>1991 年 3 月克利夫兰共济会礼堂录音（DG，1992 年发行；同碟另有德彪西）。指挥：皮埃尔·布列兹；乐团：克利夫兰管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-布列兹1995/">布列兹 - 伦敦交响乐团 - 1995-05-26</a></h3> <p class="page-note">Boulez - London Symphony Orchestra - 1995-05-26</p> <p class="page-note">1995-05-26 路 东京三得利大厅 Suntory Hall, Tokyo</p> <p>1995 年 5 月 26 日东京三得利大厅现场（日本巡演）。指挥：皮埃尔·布列兹；乐团：伦敦交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-布列兹2006/">布列兹 - 斯卡拉剧院管弦乐团 - 2006-12</a></h3> <p class="page-note">Boulez - Orchestra del Teatro alla Scala - 2006-12</p> <p class="page-note">2006-12 路 米兰斯卡拉剧院 Teatro alla Scala, Milano（圣诞音乐会）</p> <p>2006 年米兰斯卡拉歌剧院圣诞音乐会现场（同场另演《夜莺》）。指挥：皮埃尔·布列兹；乐团：斯卡拉剧院管弦乐团。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-艾特沃什2004/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-艾特沃什2004/春之祭-艾特沃什2004-69b666897ef1.png" alt="彼得·艾特沃什 - Junge Deutsche Philharmonie - 2004-09-11 至 2004-09-12" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-艾特沃什2004/">彼得·艾特沃什 - Junge Deutsche Philharmonie - 2004-09-11 至 2004-09-12</a></h3> <p class="page-note">Eötvös - Junge Deutsche Philharmonie - 2004-09-11 至 2004-09-12</p> <p class="page-note">2004-09-11 至 2004-09-12 路 莱比锡布商大厦音乐厅 Gewandhaus, Leipzig</p> <p>2004 年 9 月 11–12 日莱比锡布商大厦录音（BMC CD 118，2005 年发行；同辑另收《玛芙拉》）。指挥：彼得·艾特沃什；乐团：德国青年爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-诺特2025/">诺特 - 瑞士罗曼德管弦乐团 - 2025-07-03</a></h3> <p class="page-note">Nott - Orchestre de la Suisse Romande - 2025-07-03</p> <p class="page-note">2025-07-03 路 北京国家大剧院音乐厅 National Centre for the Performing Arts, Beijing</p> <p>2025 年 7 月 3 日北京国家大剧院现场。指挥：乔纳森·诺特；乐团：瑞士罗曼德管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-萨洛宁2016/">埃萨-佩卡·萨洛宁 - 芬兰广播交响乐团 - 2016-09-16</a></h3> <p class="page-note">Salonen - Finnish Radio Symphony Orchestra - 2016-09-16</p> <p class="page-note">2016-09-16 路 赫尔辛基音乐中心 Musiikkitalo, Helsinki</p> <p>2016 年 9 月 16 日赫尔辛基音乐中心现场。指挥：埃萨-佩卡·萨洛宁；乐团：芬兰广播交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-萨洛宁2006/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-萨洛宁2006/春之祭-萨洛宁2006-3eaa8762d989.png" alt="埃萨-佩卡·萨洛宁 - 洛杉矶爱乐乐团 - 2006-01" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-萨洛宁2006/">埃萨-佩卡·萨洛宁 - 洛杉矶爱乐乐团 - 2006-01</a></h3> <p class="page-note">Salonen - Los Angeles Philharmonic - 2006-01</p> <p class="page-note">2006-01 路 洛杉矶迪士尼音乐厅 Walt Disney Concert Hall, Los Angeles</p> <p>2006 年 1 月洛杉矶迪士尼音乐厅现场录音（DG 2006；采用 1947 年修订版）。指挥：埃萨-佩卡·萨洛宁；乐团：洛杉矶爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-贝努姆1946/">贝奴姆 - 阿姆斯特丹皇家音乐厅管弦乐团 - 1946-09-11</a></h3> <p class="page-note">Beinum - Royal Concertgebouw Orchestra - 1946-09-11</p> <p class="page-note">1946-09-11 路 阿姆斯特丹音乐厅 Concertgebouw, Amsterdam</p> <p>1946 年 9 月 11 日阿姆斯特丹音乐厅录音。指挥：爱德华·范·贝努姆；乐团：阿姆斯特丹皇家音乐厅管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-梅塔2009/">祖宾·梅塔 - 阿姆斯特丹皇家音乐厅管弦乐团 - 2009-01-14</a></h3> <p class="page-note">Mehta - Royal Concertgebouw Orchestra - 2009-01-14</p> <p class="page-note">2009-01-14 路 阿姆斯特丹音乐厅 Concertgebouw, Amsterdam</p> <p>2009 年 1 月 14 日阿姆斯特丹音乐厅定期音乐会现场（同场另演《三乐章交响曲》《诗篇交响曲》）。指挥：祖宾·梅塔；乐团：阿姆斯特丹皇家音乐厅管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-拉特尔2014/">拉特 - 柏林爱乐乐团 - 2014</a></h3> <p class="page-note">Rattle - Berliner Philharmoniker - 2014</p> <p class="page-note">2014 路 巴登-巴登节日剧院 Festspielhaus Baden-Baden</p> <p>2014 年巴登-巴登节日剧院现场。指挥：西蒙·拉特尔；乐团：柏林爱乐乐团。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-海廷克1993/">海廷克 - 柏林爱乐乐团 - 1993</a></h3> <p class="page-note">Haitink - Berliner Philharmoniker - 1993</p> <p class="page-note">1993 路 伦敦皇家阿尔伯特大厅 Royal Albert Hall, London</p> <p>1993 年柏林爱乐欧洲音乐会（伦敦皇家阿尔伯特大厅）。指挥：伯纳德·海廷克；乐团：柏林爱乐乐团。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-马泽尔2010/">马泽尔 - 维也纳爱乐乐团 - 2010-03-01</a></h3> <p class="page-note">Maazel - Vienna Philharmonic Orchestra - 2010-03-01</p> <p class="page-note">2010-03-01 路 巴黎 Paris（巡演音乐会）</p> <p>2010 年 3 月 1 日维也纳爱乐乐团巴黎巡演现场（同场贝多芬《田园》）。指挥：洛林·马泽尔。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-马泽尔1998/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-马泽尔1998/春之祭-马泽尔1998-71858b0aade2.png" alt="马泽尔 - 巴伐利亚广播交响乐团 - 1998-04-02 至 1998-04-03" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-马泽尔1998/">马泽尔 - 巴伐利亚广播交响乐团 - 1998-04-02 至 1998-04-03</a></h3> <p class="page-note">Maazel - Bavarian Radio Symphony Orchestra - 1998-04-02 至 1998-04-03</p> <p class="page-note">1998-04-02 至 1998-04-03 路 慕尼黑嘉斯台音乐厅 Herkulessaal, München</p> <p>1998 年 4 月 2–3 日慕尼黑嘉斯台音乐厅现场（BR Klassik；同辑另收《火鸟》）。指挥：洛林·马泽尔；乐团：巴伐利亚广播交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-马泽尔1980/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-马泽尔1980/春之祭-马泽尔1980-dfff800719d9.png" alt="马泽尔 - 克利夫兰管弦乐团 - 1980-05-14" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-马泽尔1980/">马泽尔 - 克利夫兰管弦乐团 - 1980-05-14</a></h3> <p class="page-note">Maazel - The Cleveland Orchestra - 1980-05-14</p> <p class="page-note">1980-05-14 路 克利夫兰塞弗伦斯音乐厅 Severance Hall, Cleveland</p> <p>1980 年 5 月 14 日克利夫兰塞弗伦斯音乐厅录音（Telarc 数字录音，1980 年发行）。指挥：洛林·马泽尔；乐团：克利夫兰管弦乐团。注：你提供的标注为 1974，实际录音日期为 1980-05-14。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-马尔凯维奇1959/">伊戈尔·马尔凯维奇 - 捷克爱乐乐团 - 1959-05-30</a></h3> <p class="page-note">Markevitch - Czech Philharmonic Orchestra - 1959-05-30</p> <p class="page-note">1959-05-30 路 布拉格斯美塔那音乐厅 Smetana Hall, Prague（布拉格之春音乐节）</p> <p>1959 年 5 月 30 日布拉格之春国际音乐节现场（斯美塔那音乐厅）。指挥：伊戈尔·马尔凯维奇；乐团：捷克爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-苏伊特纳1962/">奥特马·苏伊特纳 - 德累斯顿交响乐团 - 1962</a></h3> <p class="page-note">Suitner - Sächsische Staatskapelle Dresden - 1962</p> <p class="page-note">1962 路 德累斯顿圣卢卡斯教堂 St. Lukas Kirche, Dresden</p> <p>1962 年德累斯顿圣卢卡斯教堂录音。指挥：奥特马·苏伊特纳；乐团：德累斯顿国家管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-春之祭-安切尔1963/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/春之祭-安切尔1963/春之祭-安切尔1963-85875bd91354.png" alt="卡雷尔·安切尔 - 捷克爱乐乐团 - 1963-03" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-安切尔1963/">卡雷尔·安切尔 - 捷克爱乐乐团 - 1963-03</a></h3> <p class="page-note">Ančerl - Czech Philharmonic Orchestra - 1963-03</p> <p class="page-note">1963-03 路 布拉格 Prague</p> <p>1963 年 3 月录音（Supraphon Gold Edition；与《彼得鲁什卡》同辑）。指挥：卡雷尔·安切尔；乐团：捷克爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-斯维特兰诺夫1966/">叶夫根尼·斯维特兰诺夫 - 苏联国家交响乐团 - 1966</a></h3> <p class="page-note">Svetlanov - USSR State Symphony Orchestra - 1966</p> <p class="page-note">1966 路 莫斯科 Moscow（录音室）</p> <p>1966 年莫斯科录音室录音（Melodiya）。指挥：叶夫根尼·斯维特兰诺夫；乐团：苏联国家交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-捷杰耶夫2013/">瓦莱里·捷杰耶夫 - 马林斯基剧院管弦乐团 - 2013</a></h3> <p class="page-note">Gergiev - Mariinsky Orchestra - 2013</p> <p class="page-note">2013 路 （100 周年纪念演出）</p> <p>2013 年春之祭首演 100 周年纪念演出（马林斯基剧院管弦乐团）。指挥：瓦莱里·捷杰耶夫。具体日期与场地待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-纽迈尔版/">纽迈尔编舞版（指挥与乐团不详）</a></h3> <p class="page-note">纽迈尔编舞版（指挥与乐团不详）</p>  <p>约翰·纽迈尔（John Neumeier）编舞的《春之祭》舞台版本视频。主要舞者：Ketevan Papava、Sveva Gargiulo、Géraud Wielick、Fiona McGee、Eszter Ledán、Zsolt Tör…</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-春之祭-皮娜鲍什版/">皮娜·鲍什编舞版（指挥与乐团不详）</a></h3> <p class="page-note">皮娜·鲍什编舞版（指挥与乐团不详）</p>  <p>皮娜·鲍什（Pina Bausch）编舞的《春之祭》舞台版本视频。指挥与乐团资料待补。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article> </div> </section> </div>  </main> <footer class="site-footer"> <div class="container site-footer__inner"> <div> <strong>古典导聆不全书</strong> <p>本站仅提供导聆说明与外部资源链接，不存储录音录像文件；相关内容版权归原权利人所有。</p> </div> <div> <span>联系方式</span> <p>QQ 439183718(群) 247996796(管理员)</p> </div> </div> </footer> <script>
+      // Local resource links are opened through the Electron preload bridge
+      // (`desktop:open-local-resource`, validated in the main process). The old
+      // same-origin local-resource GET endpoint has been removed, so a plain
+      // browser only gets an explicit "desktop app" hint.
+      (() => {
+        let hintTimer = 0;
+
+        function showLocalResourceHint(message) {
+          let hint = document.getElementById("local-resource-hint");
+          if (!hint) {
+            hint = document.createElement("div");
+            hint.id = "local-resource-hint";
+            hint.setAttribute("role", "status");
+            hint.style.cssText =
+              "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:min(560px,90vw);" +
+              "background:#2f2a24;color:#f7efe2;padding:10px 16px;border-radius:8px;z-index:9999;" +
+              "font:14px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.28);";
+            document.body.appendChild(hint);
+          }
+          hint.textContent = message;
+          window.clearTimeout(hintTimer);
+          hintTimer = window.setTimeout(() => hint.remove(), 6000);
+        }
+
+        async function openLocalResource(trigger) {
+          const target = trigger.getAttribute("data-local-resource-path") || "";
+          const bridge = window.desktopLauncher;
+          if (!bridge || typeof bridge.openLocalResource !== "function") {
+            showLocalResourceHint("该链接指向本地文件，仅可在「不全书」桌面应用中打开。");
+            return;
+          }
+          try {
+            await bridge.openLocalResource(target);
+          } catch (error) {
+            showLocalResourceHint(
+              `无法打开本地文件：${error instanceof Error ? error.message : String(error)}`,
+            );
+          }
+        }
+
+        function findLocalResourceTrigger(event) {
+          const element = event.target instanceof Element ? event.target : null;
+          const trigger = element ? element.closest('[data-local-resource-link="true"]') : null;
+          return trigger instanceof HTMLElement ? trigger : null;
+        }
+
+        document.addEventListener("click", (event) => {
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key !== "Enter" && event.key !== " ") {
+            return;
+          }
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        // External resource links open in the system browser, never inside the
+        // packaged local-site window.
+        document.addEventListener("click", (event) => {
+          const anchor = event.target instanceof Element ? event.target.closest("a[href]") : null;
+          if (!anchor) {
+            return;
+          }
+          const href = anchor.getAttribute("href") || "";
+          if (!/^https?:/i.test(href)) {
+            return;
+          }
+          const bridge = window.desktopLauncher;
+          if (bridge && typeof bridge.openExternal === "function") {
+            event.preventDefault();
+            void bridge.openExternal(href);
+          }
+        });
+      })();
+    </script> </body> </html>

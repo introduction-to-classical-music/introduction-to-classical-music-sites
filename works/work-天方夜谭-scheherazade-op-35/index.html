@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>古典导聆不全书 | 天方夜谭</title><meta name="description" content="里姆斯基-科萨科夫 1888 年创作的交响组曲（Op. 35），灵感来自《一千零一夜》。全曲四个乐章，以小提琴独奏代表舍赫拉查德、低沉主题代表苏丹王，描绘辛巴达的船、卡兰达王子的故事、王子与公主、巴格达的节日与船难等场景，是俄国标题音乐与配器艺术的代表作。"><link rel="icon" href="/introduction-to-classical-music-sites/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/introduction-to-classical-music-sites/favicon.svg"><link rel="shortcut icon" href="/introduction-to-classical-music-sites/favicon.ico"><link rel="stylesheet" href="/introduction-to-classical-music-sites/_astro/BaseLayout.BT2DtkSD.css"></head> <body> <header class="site-header"> <div class="container site-header__inner"> <div class="site-header__spacer" aria-hidden="true"></div> <nav class="site-nav" aria-label="主导航"> <a href="/introduction-to-classical-music-sites/">首页</a><a href="/introduction-to-classical-music-sites/composers/">作曲家</a><a href="/introduction-to-classical-music-sites/conductors/">指挥</a><a href="/introduction-to-classical-music-sites/search/">搜索</a><a href="/introduction-to-classical-music-sites/about/">关于</a> </nav> <div class="site-search-shell" data-site-search> <button class="site-search__toggle" type="button" aria-label="打开搜索" aria-expanded="false"> <svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M10.5 4.5a6 6 0 1 0 0 12a6 6 0 0 0 0-12Zm0-1.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 0 1 0-15Zm6.1 12.54l4.43 4.42l-1.06 1.06l-4.42-4.43z"></path> </svg> </button> <form action="/introduction-to-classical-music-sites/search/" class="site-search" role="search"> <label class="sr-only" for="global-search">搜索</label> <input id="global-search" name="q" type="search" placeholder="搜索作曲家、指挥、乐团、类型、作品"> </form> </div> </div> </header> <script>
+  const searchShell = document.querySelector("[data-site-search]");
+  const toggle = searchShell?.querySelector(".site-search__toggle");
+  const input = searchShell?.querySelector("input");
+
+  toggle?.addEventListener("click", () => {
+    const nextState = !searchShell.classList.contains("is-open");
+    searchShell.classList.toggle("is-open", nextState);
+    toggle.setAttribute("aria-expanded", nextState ? "true" : "false");
+    if (nextState && input instanceof HTMLInputElement) {
+      input.focus();
+    }
+  });
+
+  input?.addEventListener("blur", () => {
+    if (input instanceof HTMLInputElement && !input.value.trim()) {
+      searchShell?.classList.remove("is-open");
+      toggle?.setAttribute("aria-expanded", "false");
+    }
+  });
+</script> <main class="page-shell">  <div class="container page-section"> <section class="section-heading section-heading--centered"> <p class="section-heading__eyebrow">Work</p> <h1>天方夜谭</h1> <p class="page-note"> 尼古拉·里姆斯基-科萨科夫  / 交响组曲 </p> <p class="page-lead">Scheherazade, Op. 35</p> <p class="page-note">作品号：Op. 35</p> </section> <div class="expandable-summary composer-summary" data-expandable-summary style="--expandable-summary-lines:8;"><p class="expandable-summary__content body-copy" data-expandable-summary-content>里姆斯基-科萨科夫 1888 年创作的交响组曲（Op. 35），灵感来自《一千零一夜》。全曲四个乐章，以小提琴独奏代表舍赫拉查德、低沉主题代表苏丹王，描绘辛巴达的船、卡兰达王子的故事、王子与公主、巴格达的节日与船难等场景，是俄国标题音乐与配器艺术的代表作。</p></div><script>
+  const expandableSummaries = document.querySelectorAll("[data-expandable-summary]");
+
+  expandableSummaries.forEach((container) => {
+    const content = container.querySelector("[data-expandable-summary-content]");
+    const toggle = container.querySelector("[data-expandable-summary-toggle]");
+    const tail = container.querySelector("[data-expandable-summary-tail]");
+
+    if (!content || !toggle || !tail) {
+      return;
+    }
+
+    const updateVisibility = () => {
+      const collapsed = !container.classList.contains("is-expanded");
+      const overflowing = content.scrollHeight > content.clientHeight + 2;
+      tail.hidden = !overflowing && collapsed;
+    };
+
+    toggle.addEventListener("click", () => {
+      const expanded = container.classList.toggle("is-expanded");
+      toggle.textContent = expanded ? toggle.dataset.collapseLabel || "折叠" : toggle.dataset.expandLabel || "展开";
+      toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+      if (!expanded) {
+        requestAnimationFrame(updateVisibility);
+      }
+    });
+
+    requestAnimationFrame(updateVisibility);
+    window.addEventListener("resize", updateVisibility, { passive: true });
+  });
+</script>  <div class="section-divider"></div> <section> <div class="section-heading section-heading--centered section-heading--subsection"> <p class="section-heading__eyebrow">Recommended Recordings</p> <h2>推荐版本</h2> </div> <div class="work-recording-list"> <article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-康德拉辛1979/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-康德拉辛1979/天方夜谭-康德拉辛1979-f5ee63ce926d.png" alt="基里尔·康德拉辛 - 阿姆斯特丹皇家音乐厅管弦乐团 - 1979-06" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-康德拉辛1979/">康德拉辛 - 阿姆斯特丹皇家音乐厅管弦乐团 - 1979-06</a></h3> <p class="page-note">Kondrašin - Royal Concertgebouw Orchestra - 1979-06</p> <p class="page-note">1979-06 路 阿姆斯特丹音乐厅 Concertgebouw, Amsterdam</p> <p>1979 年 6 月阿姆斯特丹音乐厅录音（Philips，℗1980；小提琴独奏 Herman Krebbers）。指挥：基里尔·康德拉辛；乐团：阿姆斯特丹皇家音乐厅管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-斯维特兰诺夫1969/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-斯维特兰诺夫1969/天方夜谭-斯维特兰诺夫1969-005eed630b3d.png" alt="叶夫根尼·斯维特兰诺夫 - 国家学术交响乐团 - 1969" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-斯维特兰诺夫1969/">叶夫根尼·斯维特兰诺夫 - 国家学术交响乐团 - 1969</a></h3> <p class="page-note">Svetlanov - State Academic Symphony Orchestra - 1969</p> <p class="page-note">1969 路 莫斯科 Moscow</p> <p>1969 年莫斯科录音（Melodiya；1984 年再版，2023 年收入《The Best Symphonic Works》数字合辑）。图2 为 Melodiya 原版《天方夜谭 / 西班牙随想曲》封面，图3 为 2023 年合辑封面—…</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-马克拉斯1989/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-马克拉斯1989/天方夜谭-马克拉斯1989-7321c100af16.png" alt="查尔斯·马克拉斯 - 伦敦交响乐团 - 1989" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-马克拉斯1989/">查尔斯·马克拉斯 - 伦敦交响乐团 - 1989</a></h3> <p class="page-note">Mackerras - London Symphony Orchestra - 1989</p> <p class="page-note">1989 路 伦敦 London</p> <p>1989 年录音（Telarc，℗1990-06；小提琴独奏 Kees Hulsmann）。指挥：查尔斯·马克拉斯；乐团：伦敦交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-马尔凯维奇1962/">伊戈尔·马尔凯维奇 - 伦敦交响乐团 - 1962-10-20 至 1962-10-22</a></h3> <p class="page-note">Markevitch - London Symphony Orchestra - 1962-10-20 至 1962-10-22</p> <p class="page-note">1962-10-20 至 1962-10-22 路 伦敦 London</p> <p>1962 年 10 月 20–22 日伦敦录音（小提琴独奏 Erich Gruenberg）。指挥：伊戈尔·马尔凯维奇；乐团：伦敦交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-雅尔维1986/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-雅尔维1986/天方夜谭-雅尔维1986-ce32ba194b4e.png" alt="尼姆·雅尔维 - 皇家苏格兰国家管弦乐团 - 1986-05-08 至 1986-05-10" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-雅尔维1986/">尼姆·雅尔维 - 皇家苏格兰国家管弦乐团 - 1986-05-08 至 1986-05-10</a></h3> <p class="page-note">Järvi - Royal Scottish National Orchestra - 1986-05-08 至 1986-05-10</p> <p class="page-note">1986-05-08 至 1986-05-10 路 格拉斯哥 SNO Centre, Glasgow</p> <p>1986 年 5 月 8–10 日格拉斯哥 SNO Centre 录音（Chandos，℗1986-11；小提琴独奏 Edwin Paling；同辑另收格拉祖诺夫《斯坚卡·拉辛》）。指挥：尼姆·雅尔维；乐团：皇家苏格兰国家管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-贝努姆1956/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-贝努姆1956/天方夜谭-贝努姆1956-1183ebe46905.png" alt="贝奴姆 - 阿姆斯特丹皇家音乐厅管弦乐团 - 1956-05-29" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-贝努姆1956/">贝奴姆 - 阿姆斯特丹皇家音乐厅管弦乐团 - 1956-05-29</a></h3> <p class="page-note">Beinum - Royal Concertgebouw Orchestra - 1956-05-29</p> <p class="page-note">1956-05-29 路 阿姆斯特丹音乐厅 Concertgebouw, Amsterdam</p> <p>1956 年 5 月 29 日阿姆斯特丹音乐厅录音（Philips；后收入 Decca 套装，同集另收鲍罗丁《鞑靼舞曲》等；小提琴独奏 Jan Damen）。指挥：爱德华·范·贝努姆；乐团：阿姆斯特丹皇家音乐厅管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-安切尔1957/">卡雷尔·安切尔 - 柏林广播交响乐团 - 1957-01-23 至 1957-01-25</a></h3> <p class="page-note">Ančerl - Rundfunk-Sinfonieorchester Berlin - 1957-01-23 至 1957-01-25</p> <p class="page-note">1957-01-23 至 1957-01-25 路 柏林 Berlin</p> <p>1957 年 1 月 23、25 日柏林录音。指挥：卡雷尔·安切尔；乐团：柏林广播交响乐团（Rundfunk-Sinfonieorchester Berlin）。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-蒙都1942/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-蒙都1942/天方夜谭-蒙都1942-8093c703290e.png" alt="蒙都 - 旧金山交响乐团 - 1942-03-03 至 1942-03-04" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-蒙都1942/">蒙都 - 旧金山交响乐团 - 1942-03-03 至 1942-03-04</a></h3> <p class="page-note">Monteux - San Francisco Symphony - 1942-03-03 至 1942-03-04</p> <p class="page-note">1942-03-03 至 1942-03-04 路 旧金山战争纪念歌剧院 War Memorial Opera House, San Francisco</p> <p>1942 年 3 月 3–4 日旧金山战争纪念歌剧院录音（RCA Victor；线缆传送至好莱坞录制）。指挥：皮埃尔·蒙都；乐团：旧金山交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-肯佩1967/">肯佩 - 皇家爱乐乐团 - 1967-02-16 至 1967-02-17</a></h3> <p class="page-note">Kempe - Royal Philharmonic Orchestra - 1967-02-16 至 1967-02-17</p> <p class="page-note">1967-02-16 至 1967-02-17 路 伦敦阿比路录音室 Abbey Road Studios, London</p> <p>1967 年 2 月 16–17 日伦敦阿比路录音室录音（EMI；小提琴独奏 Alan Loveday）。指挥：鲁道夫·肯佩；乐团：皇家爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-马泽尔1985/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-马泽尔1985/天方夜谭-马泽尔1985-f038e3dbbefc.png" alt="马泽尔 - 柏林爱乐乐团 - 1985-02" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-马泽尔1985/">马泽尔 - 柏林爱乐乐团 - 1985-02</a></h3> <p class="page-note">Maazel - Berliner Philharmoniker - 1985-02</p> <p class="page-note">1985-02 路 柏林爱乐大厅 Philharmonie, Berlin</p> <p>1985 年 2 月柏林爱乐大厅录音（DG，℗1986；小提琴独奏 Leon Spierer；同碟另收拉赫玛尼诺夫《死之岛》）。指挥：洛林·马泽尔；乐团：柏林爱乐乐团。注：图1（DG Masters 再版橙色封面）与图2（DG 原版黄色封面…</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-马泽尔1978/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/天方夜谭-马泽尔1978/天方夜谭-马泽尔1978-e7d7239173ac.png" alt="马泽尔 - 克利夫兰管弦乐团 - 1978" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-马泽尔1978/">马泽尔 - 克利夫兰管弦乐团 - 1978</a></h3> <p class="page-note">Maazel - The Cleveland Orchestra - 1978</p> <p class="page-note">1978 路 克利夫兰 Cleveland</p> <p>1978 年 Decca 录音（SXL 6874；小提琴独奏 Daniel Majeske；同辑另收《西班牙随想曲》）。指挥：洛林·马泽尔；乐团：克利夫兰管弦乐团。具体录音日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-罗津斯基1939/">阿图尔·罗津斯基 - 克利夫兰管弦乐团 - 1939 至 1940</a></h3> <p class="page-note">Rodzinski - The Cleveland Orchestra - 1939 至 1940</p> <p class="page-note">1939 至 1940 路 克利夫兰 Cleveland</p> <p>1939/40 年克利夫兰录音（Columbia 78 转）。指挥：阿图尔·罗津斯基；乐团：克利夫兰管弦乐团。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-捷米尔卡诺夫2013/">尤里·捷米尔卡诺夫 - 圣彼得堡爱乐乐团 - 2013</a></h3> <p class="page-note">Temirkanov - St. Petersburg Philharmonic Orchestra - 2013</p> <p class="page-note">2013 路 阿讷西古典音乐节 Annecy Classic Festival</p> <p>2013 年阿讷西古典音乐节现场。指挥：尤里·捷米尔卡诺夫；乐团：圣彼得堡爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-库伦齐斯2023/">库伦齐斯 - 音乐永恒乐团 - 2023-10-21 至 2023-10-22</a></h3> <p class="page-note">Currentzis - MusicAeterna - 2023-10-21 至 2023-10-22</p> <p class="page-note">2023-10-21 至 2023-10-22 路 北京国家大剧院音乐厅 National Centre for the Performing Arts, Beijing</p> <p>2023 年 10 月 21–22 日北京国家大剧院音乐厅现场（库伦齐斯与音乐永恒乐团访华首站）。指挥：特奥多尔·库伦齐斯；乐团：音乐永恒乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-雅尔维2007/">尼姆·雅尔维 - 柏林爱乐乐团 - 柏林森林剧场 Waldbühne, Berlin</a></h3> <p class="page-note">Järvi - Berliner Philharmoniker - 柏林森林剧场 Waldbühne, Berlin</p> <p class="page-note">柏林森林剧场 Waldbühne, Berlin</p> <p>尼姆·雅尔维指挥柏林爱乐的「天方夜谭之夜」森林音乐会（EuroArts 发行，2007 年）。具体演出日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-天方夜谭-捷杰耶夫2020/">瓦莱里·捷杰耶夫 - 维也纳爱乐乐团 - 2020-01-12</a></h3> <p class="page-note">Gergiev - Vienna Philharmonic Orchestra - 2020-01-12</p> <p class="page-note">2020-01-12 路 维也纳 Wien（直播录像）</p> <p>2020 年 1 月 12 日维也纳爱乐乐团音乐会直播录像（同场另演柴可夫斯基第一交响曲《冬之梦》）。指挥：瓦莱里·捷杰耶夫；乐团：维也纳爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article> </div> </section> </div>  </main> <footer class="site-footer"> <div class="container site-footer__inner"> <div> <strong>古典导聆不全书</strong> <p>本站仅提供导聆说明与外部资源链接，不存储录音录像文件；相关内容版权归原权利人所有。</p> </div> <div> <span>联系方式</span> <p>QQ 439183718(群) 247996796(管理员)</p> </div> </div> </footer> <script>
+      // Local resource links are opened through the Electron preload bridge
+      // (`desktop:open-local-resource`, validated in the main process). The old
+      // same-origin local-resource GET endpoint has been removed, so a plain
+      // browser only gets an explicit "desktop app" hint.
+      (() => {
+        let hintTimer = 0;
+
+        function showLocalResourceHint(message) {
+          let hint = document.getElementById("local-resource-hint");
+          if (!hint) {
+            hint = document.createElement("div");
+            hint.id = "local-resource-hint";
+            hint.setAttribute("role", "status");
+            hint.style.cssText =
+              "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:min(560px,90vw);" +
+              "background:#2f2a24;color:#f7efe2;padding:10px 16px;border-radius:8px;z-index:9999;" +
+              "font:14px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.28);";
+            document.body.appendChild(hint);
+          }
+          hint.textContent = message;
+          window.clearTimeout(hintTimer);
+          hintTimer = window.setTimeout(() => hint.remove(), 6000);
+        }
+
+        async function openLocalResource(trigger) {
+          const target = trigger.getAttribute("data-local-resource-path") || "";
+          const bridge = window.desktopLauncher;
+          if (!bridge || typeof bridge.openLocalResource !== "function") {
+            showLocalResourceHint("该链接指向本地文件，仅可在「不全书」桌面应用中打开。");
+            return;
+          }
+          try {
+            await bridge.openLocalResource(target);
+          } catch (error) {
+            showLocalResourceHint(
+              `无法打开本地文件：${error instanceof Error ? error.message : String(error)}`,
+            );
+          }
+        }
+
+        function findLocalResourceTrigger(event) {
+          const element = event.target instanceof Element ? event.target : null;
+          const trigger = element ? element.closest('[data-local-resource-link="true"]') : null;
+          return trigger instanceof HTMLElement ? trigger : null;
+        }
+
+        document.addEventListener("click", (event) => {
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key !== "Enter" && event.key !== " ") {
+            return;
+          }
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        // External resource links open in the system browser, never inside the
+        // packaged local-site window.
+        document.addEventListener("click", (event) => {
+          const anchor = event.target instanceof Element ? event.target.closest("a[href]") : null;
+          if (!anchor) {
+            return;
+          }
+          const href = anchor.getAttribute("href") || "";
+          if (!/^https?:/i.test(href)) {
+            return;
+          }
+          const bridge = window.desktopLauncher;
+          if (bridge && typeof bridge.openExternal === "function") {
+            event.preventDefault();
+            void bridge.openExternal(href);
+          }
+        });
+      })();
+    </script> </body> </html>

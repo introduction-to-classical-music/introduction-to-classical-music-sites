@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>古典导聆不全书 | 图画展览会</title><meta name="description" content="穆索尔斯基 1874 年创作的钢琴套曲，灵感来自画家维克托·哈特曼的遗作展。1922 年库塞维茨基委托拉威尔将其配器为管弦乐版，同年 10 月由库塞维茨基指挥在巴黎首演——本条目即拉威尔配器的管弦乐版（按用户要求归属拉威尔名下）。该配器以色彩绚丽的配器手法成为音乐会常演版本。"><link rel="icon" href="/introduction-to-classical-music-sites/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/introduction-to-classical-music-sites/favicon.svg"><link rel="shortcut icon" href="/introduction-to-classical-music-sites/favicon.ico"><link rel="stylesheet" href="/introduction-to-classical-music-sites/_astro/BaseLayout.BT2DtkSD.css"></head> <body> <header class="site-header"> <div class="container site-header__inner"> <div class="site-header__spacer" aria-hidden="true"></div> <nav class="site-nav" aria-label="主导航"> <a href="/introduction-to-classical-music-sites/">首页</a><a href="/introduction-to-classical-music-sites/composers/">作曲家</a><a href="/introduction-to-classical-music-sites/conductors/">指挥</a><a href="/introduction-to-classical-music-sites/search/">搜索</a><a href="/introduction-to-classical-music-sites/about/">关于</a> </nav> <div class="site-search-shell" data-site-search> <button class="site-search__toggle" type="button" aria-label="打开搜索" aria-expanded="false"> <svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M10.5 4.5a6 6 0 1 0 0 12a6 6 0 0 0 0-12Zm0-1.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 0 1 0-15Zm6.1 12.54l4.43 4.42l-1.06 1.06l-4.42-4.43z"></path> </svg> </button> <form action="/introduction-to-classical-music-sites/search/" class="site-search" role="search"> <label class="sr-only" for="global-search">搜索</label> <input id="global-search" name="q" type="search" placeholder="搜索作曲家、指挥、乐团、类型、作品"> </form> </div> </div> </header> <script>
+  const searchShell = document.querySelector("[data-site-search]");
+  const toggle = searchShell?.querySelector(".site-search__toggle");
+  const input = searchShell?.querySelector("input");
+
+  toggle?.addEventListener("click", () => {
+    const nextState = !searchShell.classList.contains("is-open");
+    searchShell.classList.toggle("is-open", nextState);
+    toggle.setAttribute("aria-expanded", nextState ? "true" : "false");
+    if (nextState && input instanceof HTMLInputElement) {
+      input.focus();
+    }
+  });
+
+  input?.addEventListener("blur", () => {
+    if (input instanceof HTMLInputElement && !input.value.trim()) {
+      searchShell?.classList.remove("is-open");
+      toggle?.setAttribute("aria-expanded", "false");
+    }
+  });
+</script> <main class="page-shell">  <div class="container page-section"> <section class="section-heading section-heading--centered"> <p class="section-heading__eyebrow">Work</p> <h1>图画展览会</h1> <p class="page-note"> 莫里斯·拉威尔  / 管弦乐 </p> <p class="page-lead">Pictures at an Exhibition (orchestrated by Maurice Ravel)</p> <p class="page-note">作品号：拉威尔配器版（原作无作品号）</p> </section> <div class="expandable-summary composer-summary" data-expandable-summary style="--expandable-summary-lines:8;"><p class="expandable-summary__content body-copy" data-expandable-summary-content>穆索尔斯基 1874 年创作的钢琴套曲，灵感来自画家维克托·哈特曼的遗作展。1922 年库塞维茨基委托拉威尔将其配器为管弦乐版，同年 10 月由库塞维茨基指挥在巴黎首演——本条目即拉威尔配器的管弦乐版（按用户要求归属拉威尔名下）。该配器以色彩绚丽的配器手法成为音乐会常演版本。</p></div><script>
+  const expandableSummaries = document.querySelectorAll("[data-expandable-summary]");
+
+  expandableSummaries.forEach((container) => {
+    const content = container.querySelector("[data-expandable-summary-content]");
+    const toggle = container.querySelector("[data-expandable-summary-toggle]");
+    const tail = container.querySelector("[data-expandable-summary-tail]");
+
+    if (!content || !toggle || !tail) {
+      return;
+    }
+
+    const updateVisibility = () => {
+      const collapsed = !container.classList.contains("is-expanded");
+      const overflowing = content.scrollHeight > content.clientHeight + 2;
+      tail.hidden = !overflowing && collapsed;
+    };
+
+    toggle.addEventListener("click", () => {
+      const expanded = container.classList.toggle("is-expanded");
+      toggle.textContent = expanded ? toggle.dataset.collapseLabel || "折叠" : toggle.dataset.expandLabel || "展开";
+      toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+      if (!expanded) {
+        requestAnimationFrame(updateVisibility);
+      }
+    });
+
+    requestAnimationFrame(updateVisibility);
+    window.addEventListener("resize", updateVisibility, { passive: true });
+  });
+</script>  <div class="section-divider"></div> <section> <div class="section-heading section-heading--centered section-heading--subsection"> <p class="section-heading__eyebrow">Recommended Recordings</p> <h2>推荐版本</h2> </div> <div class="work-recording-list"> <article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-马克拉斯1974/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-马克拉斯1974/图画展览会-马克拉斯1974-9fa11953e0c8.png" alt="查尔斯·马克拉斯 - 新爱乐乐团 - 1974-07-13" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-马克拉斯1974/">查尔斯·马克拉斯 - 新爱乐乐团 - 1974-07-13</a></h3> <p class="page-note">Mackerras - New Philharmonia Orchestra - 1974-07-13</p> <p class="page-note">1974-07-13 路 伦敦 London</p> <p>1974 年 7 月 13 日录音（同碟另收穆索尔斯基《霍万兴那》前奏曲《莫斯科河上的黎明》）。指挥：查尔斯·马克拉斯；乐团：新爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-库塞维茨基1930/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-库塞维茨基1930/图画展览会-库塞维茨基1930-a51c2f7b977e.png" alt="谢尔盖·库塞维茨基 - 波士顿交响乐团 - 1930-10-28 至 1930-10-30" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-库塞维茨基1930/">谢尔盖·库塞维茨基 - 波士顿交响乐团 - 1930-10-28 至 1930-10-30</a></h3> <p class="page-note">Koussevitzky - Boston Symphony Orchestra - 1930-10-28 至 1930-10-30</p> <p class="page-note">1930-10-28 至 1930-10-30 路 波士顿交响大厅 Symphony Hall, Boston</p> <p>1930 年 10 月 28–30 日波士顿交响大厅录音——拉威尔配器版的首个录音。库塞维茨基正是委托拉威尔配器并于 1922 年在巴黎首演该版的人。指挥：谢尔盖·库塞维茨基；乐团：波士顿交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-罗津斯基1945/">阿图尔·罗津斯基 - 纽约爱乐乐团 - 1945</a></h3> <p class="page-note">Rodzinski - New York Philharmonic - 1945</p> <p class="page-note">1945 路 纽约 New York</p> <p>1945 年纽约爱乐录音（8 面 78 转唱片）。指挥：阿图尔·罗津斯基；乐团：纽约爱乐乐团。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-坎泰利1951/">圭多·坎泰利 - 美国国家广播公司交响乐团 - 1951-01-22</a></h3> <p class="page-note">Cantelli - NBC Symphony Orchestra - 1951-01-22</p> <p class="page-note">1951-01-22 路 纽约 New York（广播现场）</p> <p>1951 年 1 月 22 日 NBC 交响乐团广播现场。指挥：圭多·坎泰利。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-赖纳1957/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-赖纳1957/图画展览会-赖纳1957-f4f06ed6d834.png" alt="莱纳 - 芝加哥交响乐团 - 1957-04-16" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-赖纳1957/">莱纳 - 芝加哥交响乐团 - 1957-04-16</a></h3> <p class="page-note">Reiner - Chicago Symphony Orchestra - 1957-04-16</p> <p class="page-note">1957-04-16 路 芝加哥交响大厅 Orchestra Hall, Chicago</p> <p>1957 年 4 月 16 日芝加哥交响大厅录音，RCA LSC-2201（1958-07-25 发行）。指挥：弗里茨·赖纳；乐团：芝加哥交响乐团。注：另有资料将录音日记为 1957-12-07，具体以唱片内页为准。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-斯托科夫斯基1962/">斯托科夫斯基 - 费城交响乐团 - 1962-03-16</a></h3> <p class="page-note">Stokowski - Philadelphia Orchestra - 1962-03-16</p> <p class="page-note">1962-03-16 路 费城音乐学院 Academy of Music, Philadelphia</p> <p>1962 年 3 月 16 日费城音乐学院现场。注意：本版为斯托科夫斯基自己的配器，并非拉威尔配器版（为便于检索暂列于本作品下，如需要可拆分为独立作品）。指挥：利奥波德·斯托科夫斯基；乐团：费城交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-托斯卡尼尼1948/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-托斯卡尼尼1948/图画展览会-托斯卡尼尼1948-c1c150aa52e4.png" alt="托斯卡尼尼 - 美国国家广播公司交响乐团 - 1948-02-14" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-托斯卡尼尼1948/">托斯卡尼尼 - 美国国家广播公司交响乐团 - 1948-02-14</a></h3> <p class="page-note">Toscanini - NBC Symphony Orchestra - 1948-02-14</p> <p class="page-note">1948-02-14 路 纽约卡内基音乐厅 Carnegie Hall, New York</p> <p>1948 年 2 月 14 日纽约卡内基音乐厅现场（拉威尔配器版）。指挥：阿尔图罗·托斯卡尼尼；乐团：NBC 交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-马泽尔1978/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-马泽尔1978/图画展览会-马泽尔1978-3a25f761a15b.png" alt="马泽尔 - 克利夫兰管弦乐团 - 1978-10-20" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-马泽尔1978/">马泽尔 - 克利夫兰管弦乐团 - 1978-10-20</a></h3> <p class="page-note">Maazel - The Cleveland Orchestra - 1978-10-20</p> <p class="page-note">1978-10-20 路 克利夫兰共济会礼堂 Masonic Auditorium, Cleveland</p> <p>1978 年 10 月 20 日克利夫兰共济会礼堂录音（Telarc，1979 年发行）。指挥：洛林·马泽尔；乐团：克利夫兰管弦乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-马尔凯维奇1983/">伊戈尔·马尔凯维奇 - 日本放送协会交响乐团 - 1983-01-12</a></h3> <p class="page-note">Markevitch - NHK Symphony Orchestra - 1983-01-12</p> <p class="page-note">1983-01-12 路 东京 NHK 大厅 NHK Hall, Tokyo</p> <p>1983 年 1 月 12 日东京 NHK 大厅现场。指挥：伊戈尔·马尔凯维奇；乐团：NHK 交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-戈洛瓦诺夫1947/">尼古拉·戈洛瓦诺夫 - 莫斯科广播交响乐团 - 1947</a></h3> <p class="page-note">Golovanov - Moscow Radio Symphony Orchestra - 1947</p> <p class="page-note">1947 路 莫斯科 Moscow</p> <p>1947 年莫斯科录音（拉威尔配器版）。指挥：尼古拉·戈洛瓦诺夫；乐团：全苏广播大交响乐团（莫斯科广播交响乐团）。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-斯维特兰诺夫1974/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-斯维特兰诺夫1974/图画展览会-斯维特兰诺夫1974-172ae02ca137.png" alt="叶夫根尼·斯维特兰诺夫 - 苏联国家交响乐团 - 1974" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-斯维特兰诺夫1974/">叶夫根尼·斯维特兰诺夫 - 苏联国家交响乐团 - 1974</a></h3> <p class="page-note">Svetlanov - USSR State Symphony Orchestra - 1974</p> <p class="page-note">1974 路 莫斯科 Moscow</p> <p>1974 年录音（Melodiya；同辑另收《死之歌舞》《戈利岑的列车》《凯旋进行曲》）。指挥：叶夫根尼·斯维特兰诺夫；乐团：苏联国家交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-捷米尔卡诺夫2014/">尤里·捷米尔卡诺夫 - 圣彼得堡爱乐乐团 - 2014</a></h3> <p class="page-note">Temirkanov - St. Petersburg Philharmonic Orchestra - 2014</p> <p class="page-note">2014 路 阿讷西古典音乐节 Annecy Classic Festival</p> <p>2014 年阿讷西古典音乐节现场。指挥：尤里·捷米尔卡诺夫；乐团：圣彼得堡爱乐乐团。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-捷杰耶夫2000/">瓦莱里·捷杰耶夫 - 维也纳爱乐乐团 - 2000-04-30</a></h3> <p class="page-note">Gergiev - Vienna Philharmonic Orchestra - 2000-04-30</p> <p class="page-note">2000-04-30 路 维也纳金色大厅 Musikverein, Wien</p> <p>2000 年 4 月 30 日维也纳爱乐乐团 1999–2000 乐季第 8 场定期音乐会现场（立体声录音）。指挥：瓦莱里·捷杰耶夫。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-朱利尼1964/">朱里尼 - 爱乐乐团 - 1964-03-03</a></h3> <p class="page-note">Giulini - Philharmonia Orchestra - 1964-03-03</p> <p class="page-note">1964-03-03 路 伦敦沃特福德市政厅 Watford Town Hall, London</p> <p>1964 年 3 月 3 日伦敦沃特福德市政厅录制（有影像）。指挥：卡洛·马里亚·朱利尼；乐团：爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-西诺波利1989/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-西诺波利1989/图画展览会-西诺波利1989-5cfe2731c324.png" alt="西诺波利 - 纽约爱乐乐团 - 1989-12" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-西诺波利1989/">西诺波利 - 纽约爱乐乐团 - 1989-12</a></h3> <p class="page-note">Sinopoli - New York Philharmonic - 1989-12</p> <p class="page-note">1989-12 路 纽约曼哈顿中心 Manhattan Center, New York</p> <p>1989 年 12 月纽约曼哈顿中心录音（DG）。指挥：朱塞佩·西诺波利；乐团：纽约爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-佩德罗蒂1953/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-佩德罗蒂1953/图画展览会-佩德罗蒂1953-70d5cab1dde6.png" alt="安东尼奥·佩德罗蒂 - 捷克爱乐乐团 - 1953" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-佩德罗蒂1953/">安东尼奥·佩德罗蒂 - 捷克爱乐乐团 - 1953</a></h3> <p class="page-note">Pedrotti - Czech Philharmonic Orchestra - 1953</p> <p class="page-note">1953 路 布拉格 Prague</p> <p>1953 年布拉格录音（Supraphon SUA 10164）。指挥：安东尼奥·佩德罗蒂；乐团：捷克爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-库贝利克1951/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-库贝利克1951/图画展览会-库贝利克1951-e4c8abfc5145.png" alt="库贝利克 - 芝加哥交响乐团 - 1951-04-23 至 1951-04-24" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-库贝利克1951/">库贝利克 - 芝加哥交响乐团 - 1951-04-23 至 1951-04-24</a></h3> <p class="page-note">Kubelík - Chicago Symphony Orchestra - 1951-04-23 至 1951-04-24</p> <p class="page-note">1951-04-23 至 1951-04-24 路 芝加哥交响大厅 Orchestra Hall, Chicago</p> <p>1951 年 4 月 23–24 日芝加哥交响大厅录音（Mercury）。指挥：拉斐尔·库贝利克；乐团：芝加哥交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-安切尔1964/">卡雷尔·安切尔 - 捷克爱乐乐团 - 1964-11-12</a></h3> <p class="page-note">Ančerl - Czech Philharmonic Orchestra - 1964-11-12</p> <p class="page-note">1964-11-12 路 巴黎 Paris（现场）</p> <p>1964 年 11 月 12 日巴黎现场。指挥：卡雷尔·安切尔；乐团：捷克爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-阿巴多1981/">阿巴多 - 伦敦交响乐团 - 1981-03</a></h3> <p class="page-note">Abbado - London Symphony Orchestra - 1981-03</p> <p class="page-note">1981-03 路 伦敦皇家节日大厅 Royal Festival Hall, London</p> <p>1981 年 3 月伦敦皇家节日大厅现场（乐团迁往巴比肯中心前一年）。指挥：克劳迪奥·阿巴多；乐团：伦敦交响乐团。具体日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-切利比达克1980/">塞尔吉乌·切利比达克 - 伦敦交响乐团 - 1980-04-18</a></h3> <p class="page-note">Celibidache - London Symphony Orchestra - 1980-04-18</p> <p class="page-note">1980-04-18 路 东京 NHK 大厅 NHK Hall, Tokyo</p> <p>1980 年 4 月 18 日东京 NHK 大厅现场。指挥：塞尔吉乌·切利比达克；乐团：伦敦交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-索尔蒂1990/">格奥尔格·索尔蒂 - 芝加哥交响乐团 - 1990-04-15</a></h3> <p class="page-note">Solti - Chicago Symphony Orchestra - 1990-04-15</p> <p class="page-note">1990-04-15 路 东京三得利大厅 Suntory Hall, Tokyo</p> <p>1990 年 4 月 15 日东京三得利大厅现场（拉威尔配器版）。指挥：格奥尔格·索尔蒂；乐团：芝加哥交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-雅尔维1989/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-雅尔维1989/图画展览会-雅尔维1989-11da0df1caac.png" alt="尼姆·雅尔维 - 芝加哥交响乐团 - 1989-11-27 至 1989-11-28" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-雅尔维1989/">尼姆·雅尔维 - 芝加哥交响乐团 - 1989-11-27 至 1989-11-28</a></h3> <p class="page-note">Järvi - Chicago Symphony Orchestra - 1989-11-27 至 1989-11-28</p> <p class="page-note">1989-11-27 至 1989-11-28 路 芝加哥交响大厅 Orchestra Hall, Chicago</p> <p>1989 年 11 月 27–28 日芝加哥交响大厅录音（Chandos 1990-04 发行；同碟另收斯克里亚宾《狂喜之诗》）。指挥：尼姆·雅尔维；乐团：芝加哥交响乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-卡拉扬1987/">卡拉扬 - 柏林爱乐乐团 - 1987-05-11</a></h3> <p class="page-note">Karajan - Berliner Philharmoniker - 1987-05-11</p> <p class="page-note">1987-05-11 路 科隆爱乐大厅 Philharmonie, Köln（现场）</p> <p>1987 年 5 月 11 日科隆爱乐大厅现场。指挥：赫伯特·冯·卡拉扬；乐团：柏林爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-卡拉扬1988/">卡拉扬 - 柏林爱乐乐团 - 1988-05-04</a></h3> <p class="page-note">Karajan - Berliner Philharmoniker - 1988-05-04</p> <p class="page-note">1988-05-04 路 东京文化会馆 Tokyo Bunka Kaikan（现场）</p> <p>1988 年 5 月 4 日东京文化会馆现场（日本巡演）。指挥：赫伯特·冯·卡拉扬；乐团：柏林爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-马尔凯维奇1953/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/图画展览会-马尔凯维奇1953/图画展览会-马尔凯维奇1953-f44b67ad55eb.png" alt="伊戈尔·马尔凯维奇 - 柏林爱乐乐团 - 1953-11-23 至 1953-11-29" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-图画展览会-马尔凯维奇1953/">伊戈尔·马尔凯维奇 - 柏林爱乐乐团 - 1953-11-23 至 1953-11-29</a></h3> <p class="page-note">Markevitch - Berliner Philharmoniker - 1953-11-23 至 1953-11-29</p> <p class="page-note">1953-11-23 至 1953-11-29 路 柏林耶稣基督教堂 Jesus-Christus-Kirche, Berlin</p> <p>1953 年 11 月 23–29 日柏林耶稣基督教堂录音（DG LP 16 061，1953 年发行；1998 年 CD 再版）。指挥：伊戈尔·马尔凯维奇；乐团：柏林爱乐乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article> </div> </section> </div>  </main> <footer class="site-footer"> <div class="container site-footer__inner"> <div> <strong>古典导聆不全书</strong> <p>本站仅提供导聆说明与外部资源链接，不存储录音录像文件；相关内容版权归原权利人所有。</p> </div> <div> <span>联系方式</span> <p>QQ 439183718(群) 247996796(管理员)</p> </div> </div> </footer> <script>
+      // Local resource links are opened through the Electron preload bridge
+      // (`desktop:open-local-resource`, validated in the main process). The old
+      // same-origin local-resource GET endpoint has been removed, so a plain
+      // browser only gets an explicit "desktop app" hint.
+      (() => {
+        let hintTimer = 0;
+
+        function showLocalResourceHint(message) {
+          let hint = document.getElementById("local-resource-hint");
+          if (!hint) {
+            hint = document.createElement("div");
+            hint.id = "local-resource-hint";
+            hint.setAttribute("role", "status");
+            hint.style.cssText =
+              "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:min(560px,90vw);" +
+              "background:#2f2a24;color:#f7efe2;padding:10px 16px;border-radius:8px;z-index:9999;" +
+              "font:14px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.28);";
+            document.body.appendChild(hint);
+          }
+          hint.textContent = message;
+          window.clearTimeout(hintTimer);
+          hintTimer = window.setTimeout(() => hint.remove(), 6000);
+        }
+
+        async function openLocalResource(trigger) {
+          const target = trigger.getAttribute("data-local-resource-path") || "";
+          const bridge = window.desktopLauncher;
+          if (!bridge || typeof bridge.openLocalResource !== "function") {
+            showLocalResourceHint("该链接指向本地文件，仅可在「不全书」桌面应用中打开。");
+            return;
+          }
+          try {
+            await bridge.openLocalResource(target);
+          } catch (error) {
+            showLocalResourceHint(
+              `无法打开本地文件：${error instanceof Error ? error.message : String(error)}`,
+            );
+          }
+        }
+
+        function findLocalResourceTrigger(event) {
+          const element = event.target instanceof Element ? event.target : null;
+          const trigger = element ? element.closest('[data-local-resource-link="true"]') : null;
+          return trigger instanceof HTMLElement ? trigger : null;
+        }
+
+        document.addEventListener("click", (event) => {
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key !== "Enter" && event.key !== " ") {
+            return;
+          }
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        // External resource links open in the system browser, never inside the
+        // packaged local-site window.
+        document.addEventListener("click", (event) => {
+          const anchor = event.target instanceof Element ? event.target.closest("a[href]") : null;
+          if (!anchor) {
+            return;
+          }
+          const href = anchor.getAttribute("href") || "";
+          if (!/^https?:/i.test(href)) {
+            return;
+          }
+          const bridge = window.desktopLauncher;
+          if (bridge && typeof bridge.openExternal === "function") {
+            event.preventDefault();
+            void bridge.openExternal(href);
+          }
+        });
+      })();
+    </script> </body> </html>

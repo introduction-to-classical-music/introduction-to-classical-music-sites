@@ -4,7 +4,7 @@
 
 西贝柳斯在1920年代中期之前创作甚丰，但在完成第七交响曲（1924年）、配乐《暴风雨》（1926年）和交响诗《塔皮奥拉》（1926年）后，他在最后30年里停止了创作主要作品——这一退隐通常被称为“耶尔文佩的沉默”（他家所在地）。虽然他被认为已停止创作，但他曾尝试继续写作，包括对第八交响曲的未完成尝试。在晚年，他创作了共济会音乐并重新编辑了一些早期作品，同时保持着对音乐新发展的积极但并不总是赞同的兴趣。尽管这种“沉默”常常令学者困惑，但实际上，西贝柳斯很明确：他觉得自己已经创作得足够多了。
 
-芬兰100马克纸币上曾印有他的肖像，直到2002年采用欧元。自2011年起，芬兰在12月8日（作曲家的生日）庆祝升旗日，这一天也被称为芬兰音乐日。"><link rel="icon" href="/introduction-to-classical-music-sites/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/introduction-to-classical-music-sites/favicon.svg"><link rel="shortcut icon" href="/introduction-to-classical-music-sites/favicon.ico"><link rel="stylesheet" href="/introduction-to-classical-music-sites/_astro/about.Zfhg6SaR.css"></head> <body> <header class="site-header"> <div class="container site-header__inner"> <div class="site-header__spacer" aria-hidden="true"></div> <nav class="site-nav" aria-label="主导航"> <a href="/introduction-to-classical-music-sites/">首页</a><a href="/introduction-to-classical-music-sites/composers/">作曲家</a><a href="/introduction-to-classical-music-sites/conductors/">指挥</a><a href="/introduction-to-classical-music-sites/search/">搜索</a><a href="/introduction-to-classical-music-sites/about/">关于</a> </nav> <div class="site-search-shell" data-site-search> <button class="site-search__toggle" type="button" aria-label="打开搜索" aria-expanded="false"> <svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M10.5 4.5a6 6 0 1 0 0 12a6 6 0 0 0 0-12Zm0-1.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 0 1 0-15Zm6.1 12.54l4.43 4.42l-1.06 1.06l-4.42-4.43z"></path> </svg> </button> <form action="/introduction-to-classical-music-sites/search/" class="site-search" role="search"> <label class="sr-only" for="global-search">搜索</label> <input id="global-search" name="q" type="search" placeholder="搜索作曲家、指挥、乐团、类型、作品"> </form> </div> </div> </header> <script>
+芬兰100马克纸币上曾印有他的肖像，直到2002年采用欧元。自2011年起，芬兰在12月8日（作曲家的生日）庆祝升旗日，这一天也被称为芬兰音乐日。"><link rel="icon" href="/introduction-to-classical-music-sites/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/introduction-to-classical-music-sites/favicon.svg"><link rel="shortcut icon" href="/introduction-to-classical-music-sites/favicon.ico"><link rel="stylesheet" href="/introduction-to-classical-music-sites/_astro/BaseLayout.BT2DtkSD.css"></head> <body> <header class="site-header"> <div class="container site-header__inner"> <div class="site-header__spacer" aria-hidden="true"></div> <nav class="site-nav" aria-label="主导航"> <a href="/introduction-to-classical-music-sites/">首页</a><a href="/introduction-to-classical-music-sites/composers/">作曲家</a><a href="/introduction-to-classical-music-sites/conductors/">指挥</a><a href="/introduction-to-classical-music-sites/search/">搜索</a><a href="/introduction-to-classical-music-sites/about/">关于</a> </nav> <div class="site-search-shell" data-site-search> <button class="site-search__toggle" type="button" aria-label="打开搜索" aria-expanded="false"> <svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M10.5 4.5a6 6 0 1 0 0 12a6 6 0 0 0 0-12Zm0-1.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 0 1 0-15Zm6.1 12.54l4.43 4.42l-1.06 1.06l-4.42-4.43z"></path> </svg> </button> <form action="/introduction-to-classical-music-sites/search/" class="site-search" role="search"> <label class="sr-only" for="global-search">搜索</label> <input id="global-search" name="q" type="search" placeholder="搜索作曲家、指挥、乐团、类型、作品"> </form> </div> </div> </header> <script>
   const searchShell = document.querySelector("[data-site-search]");
   const toggle = searchShell?.querySelector(".site-search__toggle");
   const input = searchShell?.querySelector("input");
@@ -128,6 +128,24 @@
           }
           event.preventDefault();
           void openLocalResource(trigger);
+        });
+
+        // External resource links open in the system browser, never inside the
+        // packaged local-site window.
+        document.addEventListener("click", (event) => {
+          const anchor = event.target instanceof Element ? event.target.closest("a[href]") : null;
+          if (!anchor) {
+            return;
+          }
+          const href = anchor.getAttribute("href") || "";
+          if (!/^https?:/i.test(href)) {
+            return;
+          }
+          const bridge = window.desktopLauncher;
+          if (bridge && typeof bridge.openExternal === "function") {
+            event.preventDefault();
+            void bridge.openExternal(href);
+          }
         });
       })();
     </script> </body> </html>

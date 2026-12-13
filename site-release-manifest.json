@@ -1,12 +1,12 @@
 {
   "libraryId": "6a4528d0-9bef-4560-baeb-d15fe15c97e5",
   "libraryName": "Salon Library 官方资料库",
-  "appVersion": "0.1.1",
-  "builtAt": "2026-11-17T13:28:00.453Z",
+  "appVersion": "0.1.3",
+  "builtAt": "2026-12-13T04:54:50.032Z",
   "siteBase": "/introduction-to-classical-music-sites/",
   "siteOutputMode": "public",
   "strippedLocalLinks": 0,
   "sourceLocalResourceLinks": 0,
-  "sourceDigest": "cfa59423542c6df8089059c09a22275e4256a8398850bc6d5a3fc2378463b333",
-  "siteDigest": "7a63349259952ccf3ca4cd1e755a3ddb7b42ec75c4c2573d78957cfd64d2eb68"
+  "sourceDigest": "86063908a39a8cbe05da4740293e50f63f768ba57263dad1b3feb3c8684fd4c7",
+  "siteDigest": "6806355751cbf12e3ff7a2a8a0ccff1082d0a8dd1195f97e6a62403676bff717"
 }

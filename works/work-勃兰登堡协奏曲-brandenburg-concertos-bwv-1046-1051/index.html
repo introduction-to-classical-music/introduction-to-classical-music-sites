@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>古典导聆不全书 | 勃兰登堡协奏曲</title><meta name="description" content="巴赫于 1721 年呈献给勃兰登堡藩侯克里斯蒂安·路德维希的六首协奏曲（BWV 1046–1051），是巴洛克协奏曲的巅峰之作。六首分别采用不同的独奏乐器组合，涵盖弦乐、木管、铜管与通奏低音的各种搭配，展现了巴赫对协奏曲形式的全面探索。"><link rel="icon" href="/introduction-to-classical-music-sites/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/introduction-to-classical-music-sites/favicon.svg"><link rel="shortcut icon" href="/introduction-to-classical-music-sites/favicon.ico"><link rel="stylesheet" href="/introduction-to-classical-music-sites/_astro/BaseLayout.BT2DtkSD.css"></head> <body> <header class="site-header"> <div class="container site-header__inner"> <div class="site-header__spacer" aria-hidden="true"></div> <nav class="site-nav" aria-label="主导航"> <a href="/introduction-to-classical-music-sites/">首页</a><a href="/introduction-to-classical-music-sites/composers/">作曲家</a><a href="/introduction-to-classical-music-sites/conductors/">指挥</a><a href="/introduction-to-classical-music-sites/search/">搜索</a><a href="/introduction-to-classical-music-sites/about/">关于</a> </nav> <div class="site-search-shell" data-site-search> <button class="site-search__toggle" type="button" aria-label="打开搜索" aria-expanded="false"> <svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M10.5 4.5a6 6 0 1 0 0 12a6 6 0 0 0 0-12Zm0-1.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 0 1 0-15Zm6.1 12.54l4.43 4.42l-1.06 1.06l-4.42-4.43z"></path> </svg> </button> <form action="/introduction-to-classical-music-sites/search/" class="site-search" role="search"> <label class="sr-only" for="global-search">搜索</label> <input id="global-search" name="q" type="search" placeholder="搜索作曲家、指挥、乐团、类型、作品"> </form> </div> </div> </header> <script>
+  const searchShell = document.querySelector("[data-site-search]");
+  const toggle = searchShell?.querySelector(".site-search__toggle");
+  const input = searchShell?.querySelector("input");
+
+  toggle?.addEventListener("click", () => {
+    const nextState = !searchShell.classList.contains("is-open");
+    searchShell.classList.toggle("is-open", nextState);
+    toggle.setAttribute("aria-expanded", nextState ? "true" : "false");
+    if (nextState && input instanceof HTMLInputElement) {
+      input.focus();
+    }
+  });
+
+  input?.addEventListener("blur", () => {
+    if (input instanceof HTMLInputElement && !input.value.trim()) {
+      searchShell?.classList.remove("is-open");
+      toggle?.setAttribute("aria-expanded", "false");
+    }
+  });
+</script> <main class="page-shell">  <div class="container page-section"> <section class="section-heading section-heading--centered"> <p class="section-heading__eyebrow">Work</p> <h1>勃兰登堡协奏曲</h1> <p class="page-note"> 约翰·塞巴斯蒂安·巴赫  / 协奏曲 </p> <p class="page-lead">Brandenburg Concertos, BWV 1046–1051</p> <p class="page-note">作品号：BWV 1046–1051</p> </section> <div class="expandable-summary composer-summary" data-expandable-summary style="--expandable-summary-lines:8;"><p class="expandable-summary__content body-copy" data-expandable-summary-content>巴赫于 1721 年呈献给勃兰登堡藩侯克里斯蒂安·路德维希的六首协奏曲（BWV 1046–1051），是巴洛克协奏曲的巅峰之作。六首分别采用不同的独奏乐器组合，涵盖弦乐、木管、铜管与通奏低音的各种搭配，展现了巴赫对协奏曲形式的全面探索。</p></div><script>
+  const expandableSummaries = document.querySelectorAll("[data-expandable-summary]");
+
+  expandableSummaries.forEach((container) => {
+    const content = container.querySelector("[data-expandable-summary-content]");
+    const toggle = container.querySelector("[data-expandable-summary-toggle]");
+    const tail = container.querySelector("[data-expandable-summary-tail]");
+
+    if (!content || !toggle || !tail) {
+      return;
+    }
+
+    const updateVisibility = () => {
+      const collapsed = !container.classList.contains("is-expanded");
+      const overflowing = content.scrollHeight > content.clientHeight + 2;
+      tail.hidden = !overflowing && collapsed;
+    };
+
+    toggle.addEventListener("click", () => {
+      const expanded = container.classList.toggle("is-expanded");
+      toggle.textContent = expanded ? toggle.dataset.collapseLabel || "折叠" : toggle.dataset.expandLabel || "展开";
+      toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+      if (!expanded) {
+        requestAnimationFrame(updateVisibility);
+      }
+    });
+
+    requestAnimationFrame(updateVisibility);
+    window.addEventListener("resize", updateVisibility, { passive: true });
+  });
+</script>  <div class="section-divider"></div> <section> <div class="section-heading section-heading--centered section-heading--subsection"> <p class="section-heading__eyebrow">Recommended Recordings</p> <h2>推荐版本</h2> </div> <div class="work-recording-list"> <article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-戈贝尔1987/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-戈贝尔1987/勃兰登堡协奏曲-戈贝尔1987-6538e247c68a.png" alt="莱因哈德·戈贝尔 - 科隆古乐合奏团 - 1986-06 与 1987-02" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-戈贝尔1987/">莱因哈德·戈贝尔 - 科隆古乐合奏团 - 1986-06 与 1987-02</a></h3> <p class="page-note">Goebel - Musica Antiqua Köln - 1986-06 与 1987-02</p> <p class="page-note">1986-06 与 1987-02 路 科隆德国广播室内乐厅 Deutschlandfunk Kammermusiksaal, Köln</p> <p>1986 年 6 月与 1987 年 2 月科隆德国广播室内乐厅录音（DG/Archiv，℗1987）。指挥：莱因哈德·戈贝尔；乐团：科隆古乐合奏团。注：图1（Bach 333 套装封面）与图2（Archiv 原版封面）为同一录音的不同发行…</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-哈农库特1982/">尼古劳斯·哈农库特 - 维也纳古乐合奏团 - 1982-07-05 至 1982-07-14</a></h3> <p class="page-note">Harnoncourt - Concentus Musicus Wien - 1982-07-05 至 1982-07-14</p> <p class="page-note">1982-07-05 至 1982-07-14 路 维布林根修道院图书馆大厅 Bibliothekssaal, Kloster Wiblingen</p> <p>1982 年 7 月 5–14 日维布林根修道院图书馆大厅录音（Teldec）。指挥：尼古劳斯·哈农库特；乐团：维也纳古乐合奏团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-哈农库特1964/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-哈农库特1964/勃兰登堡协奏曲-哈农库特1964-21e4fbb2ecd6.png" alt="尼古劳斯·哈农库特 - 维也纳古乐合奏团 - 1964-04" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-哈农库特1964/">尼古劳斯·哈农库特 - 维也纳古乐合奏团 - 1964-04</a></h3> <p class="page-note">Harnoncourt - Concentus Musicus Wien - 1964-04</p> <p class="page-note">1964-04 路 维也纳美泉宫剧院 Palais Schönburg, Wien</p> <p>1964 年 4 月维也纳美泉宫剧院录音（Telefunken，古乐演奏运动早期里程碑录音之一）。指挥：尼古劳斯·哈农库特；乐团：维也纳古乐合奏团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-凯伊肯2009/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-凯伊肯2009/勃兰登堡协奏曲-凯伊肯2009-2ba99d789f72.png" alt="西吉斯瓦尔德·凯伊肯 - 小乐队（La Petite Bande） - 2009-10-19 至 2009-10-23" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-凯伊肯2009/">西吉斯瓦尔德·凯伊肯 - 小乐队（La Petite Bande） - 2009-10-19 至 2009-10-23</a></h3> <p class="page-note">Kuijken - La Petite Bande - 2009-10-19 至 2009-10-23</p> <p class="page-note">2009-10-19 至 2009-10-23 路 比利时莫尔 Galaxy Studios, Mol</p> <p>2009 年 10 月 19–23 日比利时莫尔 Galaxy Studios 录音（Accent，2010 年发行）。指挥：西吉斯瓦尔德·凯伊肯；乐团：La Petite Bande。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-奇契奇2023/">博扬·奇契奇 - 荷兰巴赫协会乐团 - 2023-10-04</a></h3> <p class="page-note">Čičić - Netherlands Bach Society - 2023-10-04</p> <p class="page-note">2023-10-04 路 乌得勒支 TivoliVredenburg, Utrecht</p> <p>2023 年 10 月 4 日乌得勒支 TivoliVredenburg 录制，荷兰巴赫协会「All of Bach」项目。指挥/小提琴：博扬·奇契奇（仅第一协奏曲，非全套）。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-梅利夏尔1933/">阿洛伊斯·梅利夏尔 - 柏林国家歌剧院管弦乐团（待考） - 1933</a></h3> <p class="page-note">Melichar - Staatskapelle Berlin (?) - 1933</p> <p class="page-note">1933 路 柏林 Lützowstrasse 111 第八录音室</p> <p>1933 年柏林 Lützowstrasse 111 第八录音室录制（DG，78 转，矩阵号 749ge–752ge）。指挥：阿洛伊斯·梅利夏尔。乐团待考（可能为柏林国家歌剧院乐团成员）。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-库塞维茨基1945/">谢尔盖·库塞维茨基 - 波士顿交响乐团 - 1945-12-15</a></h3> <p class="page-note">Koussevitzky - Boston Symphony Orchestra - 1945-12-15</p> <p class="page-note">1945-12-15 路 波士顿 Boston</p> <p>1945 年 12 月 15 日波士顿录音（78 转，RCA）。指挥：谢尔盖·库塞维茨基；乐团：波士顿交响乐团。注：本录音仅含第二、三、四、五协奏曲，并非全套。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-戈德堡1958/">席蒙·戈尔德贝格 - 荷兰室内乐团 - 1958</a></h3> <p class="page-note">Goldberg - Netherlands Chamber Orchestra - 1958</p> <p class="page-note">1958 路 阿姆斯特丹 Amsterdam</p> <p>1958 年阿姆斯特丹录音。指挥：西蒙·戈德堡；乐团：荷兰室内乐团。2021 年由 CMRR 重新母带处理。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-舍尔兴1959/">舍尔兴 - 维也纳国家歌剧院管弦乐团 - 1959 至 1960</a></h3> <p class="page-note">Scherchen - Orchester der Wiener Staatsoper - 1959 至 1960</p> <p class="page-note">1959 至 1960 路 维也纳 Wien</p> <p>1959/60 年维也纳录音（Westminster）。指挥：赫尔曼·舍尔兴；乐团：维也纳国家歌剧院管弦乐团。独奏：Willy Boskowsky（小提琴）、Karl Dvorak（大管）、Jörg Schaeftlein（双簧管）、Fra…</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-克伦佩勒1960/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-克伦佩勒1960/勃兰登堡协奏曲-克伦佩勒1960-206cd14b2df0.png" alt="克伦佩勒 - 爱乐乐团 - 1960-09-30 至 1960-10-11" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-克伦佩勒1960/">克伦佩勒 - 爱乐乐团 - 1960-09-30 至 1960-10-11</a></h3> <p class="page-note">Klemperer - Philharmonia Orchestra - 1960-09-30 至 1960-10-11</p> <p class="page-note">1960-09-30 至 1960-10-11 路 伦敦阿比路录音室 Abbey Road Studio, London</p> <p>1960 年 9 月 30 日与 10 月 1–11 日伦敦阿比路录音室录音（Columbia/EMI）。指挥：奥托·克伦佩勒；乐团：爱乐乐团。独奏：Sidney Sutcliffe、Stanley Smith、Peter Newbury（…</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-马泽尔1965/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-马泽尔1965/勃兰登堡协奏曲-马泽尔1965-57941dd0eea2.png" alt="马泽尔 - 柏林广播交响乐团 - 1965-10" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-马泽尔1965/">马泽尔 - 柏林广播交响乐团 - 1965-10</a></h3> <p class="page-note">Maazel - Rundfunk-Sinfonieorchester Berlin - 1965-10</p> <p class="page-note">1965-10 路 柏林 Berlin</p> <p>1965 年 10 月柏林录音。指挥：洛林·马泽尔；乐团：柏林广播交响乐团（Rundfunk-Sinfonieorchester Berlin）。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-阿巴多1975/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-阿巴多1975/勃兰登堡协奏曲-阿巴多1975-e6bd1341adc2.png" alt="阿巴多 - 斯卡拉剧院独奏家乐团 - 1975-12 与 1976-05" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-阿巴多1975/">阿巴多 - 斯卡拉剧院独奏家乐团 - 1975-12 与 1976-05</a></h3> <p class="page-note">Abbado - I Solisti dell&#39;Orchestra del Teatro alla Scala - 1975-12 与 1976-05</p> <p class="page-note">1975-12 与 1976-05 路 米兰 Milano</p> <p>1975 年 12 月与 1976 年 5 月米兰录音（Sony Classical；另有 Ricordi LP 发行，未采用其封面）。指挥：克劳迪奥·阿巴多；乐团：斯卡拉剧院独奏家乐团。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-库普曼1984/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-库普曼1984/勃兰登堡协奏曲-库普曼1984-0ecce2de3137.png" alt="通·库普曼 - 阿姆斯特丹巴洛克乐团 - 1984" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-库普曼1984/">通·库普曼 - 阿姆斯特丹巴洛克乐团 - 1984</a></h3> <p class="page-note">Koopman - Amsterdam Baroque Orchestra - 1984</p> <p class="page-note">1984 路 阿姆斯特丹 Amsterdam</p> <p>1984 年录音（Erato，℗1985 Warner）。指挥：通·库普曼；乐团：阿姆斯特丹巴洛克乐团。注：你标注的 1983 与唱片资料（1984 录音、1985 发行）不符，已按 1984 著录。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-萨瓦尔1991/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-萨瓦尔1991/勃兰登堡协奏曲-萨瓦尔1991-fafea0be68b8.png" alt="萨瓦尔 - 国家音乐会古乐团 - 1991-03" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-萨瓦尔1991/">萨瓦尔 - 国家音乐会古乐团 - 1991-03</a></h3> <p class="page-note">Savall - Le Concert des Nations - 1991-03</p> <p class="page-note">1991-03 路 帕多瓦 Giardino Giusti 宫 Palazzo Giusti, Padova</p> <p>1991 年 3 月意大利帕多瓦 Giardino Giusti 宫录音（Alia Vox）。指挥：霍尔迪·萨瓦尔；乐团：Le Concert des Nations（另列 La Capella Reial de Catalunya 参与）…</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-德弗里恩德2007/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-德弗里恩德2007/勃兰登堡协奏曲-德弗里恩德2007-5dc8aebd9265.png" alt="扬·威廉·德·弗里恩德 - 阿姆斯特丹战斗协奏团 - 2007" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-德弗里恩德2007/">扬·威廉·德·弗里恩德 - 阿姆斯特丹战斗协奏团 - 2007</a></h3> <p class="page-note">Vriend - Combattimento Consort Amsterdam - 2007</p> <p class="page-note">2007 路 荷兰 Netherlands</p> <p>2007 年录音（Challenge Classics）。指挥：扬·威廉·德·弗里恩德；乐团：阿姆斯特丹战斗协奏团（Combattimento Consort Amsterdam）。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <a class="work-recording__thumb-link" href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-加德纳2009/"> <img class="work-recording__thumb" src="/introduction-to-classical-music-sites/library-assets/managed/recordings/勃兰登堡协奏曲-加德纳2009/勃兰登堡协奏曲-加德纳2009-5ad1f935cdc2.png" alt="加德纳 - 英国巴洛克独奏家乐团 - 2009" loading="lazy"> </a> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-加德纳2009/">加德纳 - 英国巴洛克独奏家乐团 - 2009</a></h3> <p class="page-note">Gardiner - English Baroque Soloists - 2009</p> <p class="page-note">2009 路 伦敦 London</p> <p>2009 年录音/发行（Soli Deo Gloria）。指挥：约翰·艾略特·加德纳；乐团：英国巴洛克独奏家乐团。具体录音日期待考。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article><article class="work-recording"> <div class="work-recording__thumb work-recording__thumb--empty">无图</div> <div class="work-recording__body"> <h3><a href="/introduction-to-classical-music-sites/recordings/recording-勃兰登堡协奏曲-阿巴多2007/">阿巴多 - 莫扎特乐团 - 2007</a></h3> <p class="page-note">Abbado - Orchestra Mozart - 2007</p> <p class="page-note">2007 路 意大利雷焦艾米利亚市立剧院 Teatro Municipale Valli, Reggio Emilia</p> <p>2007 年意大利雷焦艾米利亚市立剧院现场，阿巴多与莫扎特乐团演奏第一协奏曲（仅第一首，非全套）。</p> </div> <div class="work-recording__meta"> <span>推荐</span> </div> </article> </div> </section> </div>  </main> <footer class="site-footer"> <div class="container site-footer__inner"> <div> <strong>古典导聆不全书</strong> <p>本站仅提供导聆说明与外部资源链接，不存储录音录像文件；相关内容版权归原权利人所有。</p> </div> <div> <span>联系方式</span> <p>QQ 439183718(群) 247996796(管理员)</p> </div> </div> </footer> <script>
+      // Local resource links are opened through the Electron preload bridge
+      // (`desktop:open-local-resource`, validated in the main process). The old
+      // same-origin local-resource GET endpoint has been removed, so a plain
+      // browser only gets an explicit "desktop app" hint.
+      (() => {
+        let hintTimer = 0;
+
+        function showLocalResourceHint(message) {
+          let hint = document.getElementById("local-resource-hint");
+          if (!hint) {
+            hint = document.createElement("div");
+            hint.id = "local-resource-hint";
+            hint.setAttribute("role", "status");
+            hint.style.cssText =
+              "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:min(560px,90vw);" +
+              "background:#2f2a24;color:#f7efe2;padding:10px 16px;border-radius:8px;z-index:9999;" +
+              "font:14px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.28);";
+            document.body.appendChild(hint);
+          }
+          hint.textContent = message;
+          window.clearTimeout(hintTimer);
+          hintTimer = window.setTimeout(() => hint.remove(), 6000);
+        }
+
+        async function openLocalResource(trigger) {
+          const target = trigger.getAttribute("data-local-resource-path") || "";
+          const bridge = window.desktopLauncher;
+          if (!bridge || typeof bridge.openLocalResource !== "function") {
+            showLocalResourceHint("该链接指向本地文件，仅可在「不全书」桌面应用中打开。");
+            return;
+          }
+          try {
+            await bridge.openLocalResource(target);
+          } catch (error) {
+            showLocalResourceHint(
+              `无法打开本地文件：${error instanceof Error ? error.message : String(error)}`,
+            );
+          }
+        }
+
+        function findLocalResourceTrigger(event) {
+          const element = event.target instanceof Element ? event.target : null;
+          const trigger = element ? element.closest('[data-local-resource-link="true"]') : null;
+          return trigger instanceof HTMLElement ? trigger : null;
+        }
+
+        document.addEventListener("click", (event) => {
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key !== "Enter" && event.key !== " ") {
+            return;
+          }
+          const trigger = findLocalResourceTrigger(event);
+          if (!trigger) {
+            return;
+          }
+          event.preventDefault();
+          void openLocalResource(trigger);
+        });
+
+        // External resource links open in the system browser, never inside the
+        // packaged local-site window.
+        document.addEventListener("click", (event) => {
+          const anchor = event.target instanceof Element ? event.target.closest("a[href]") : null;
+          if (!anchor) {
+            return;
+          }
+          const href = anchor.getAttribute("href") || "";
+          if (!/^https?:/i.test(href)) {
+            return;
+          }
+          const bridge = window.desktopLauncher;
+          if (bridge && typeof bridge.openExternal === "function") {
+            event.preventDefault();
+            void bridge.openExternal(href);
+          }
+        });
+      })();
+    </script> </body> </html>
